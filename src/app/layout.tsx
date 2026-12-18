@@ -11,6 +11,19 @@ const fraunces = Fraunces({ variable: "--font-fraunces", subsets: ["latin"] });
 export const metadata: Metadata = {
   title: { default: "Provenance · Art valuation explorer", template: "%s · Provenance" },
   description: "Demo Next.js app: browse a fictional art catalogue with model valuations, estimate ranges and price history.",
+  metadataBase: new URL("https://provenance.v3d1.com"),
+  openGraph: {
+    type: "website",
+    url: "/",
+    siteName: "Provenance",
+    title: "Provenance · Art valuation explorer",
+    description: "Demo Next.js app: browse a fictional art catalogue with model valuations, estimate ranges and price history.",
+    images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Provenance home page with market snapshot" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: ["/og-image.jpg"],
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
