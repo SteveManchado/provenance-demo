@@ -1,5 +1,7 @@
 # Provenance · Art valuation explorer (demo)
 
+**Live demo: [provenance.v3d1.com](https://provenance.v3d1.com)** · Next.js 16 · TypeScript · TanStack Query · Zustand · Tailwind v4 · Jest · GitHub Actions
+
 A small Next.js App Router app to show how I approach a client-facing data product: a catalogue of artworks with model valuations, estimate ranges, price history and a watchlist.
 
 All artists, works, prices and auction houses are **fictional**, generated from a fixed seed.
